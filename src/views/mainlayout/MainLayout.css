@@ -1,0 +1,22 @@
+.main{
+    .siderHeader{
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        width: auto;
+        .logoImg{
+            width: 40%;
+            max-width: 70px;
+            height: 40%;
+            max-height: 70px;
+            border-radius: 50%;
+        }
+    }
+    .ant-breadcrumb {
+        margin: 16px 24px;
+        font-size: 14px;
+      }
+      .ant-breadcrumb a {
+        transition: color 0.3s;
+      }
+}

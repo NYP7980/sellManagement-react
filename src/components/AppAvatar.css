@@ -1,0 +1,12 @@
+.avatarMain{
+    display: flex;
+    justify-content: center;
+    align-items: space-evenly;
+    width: 100%;
+    .avatarImg{
+        margin-top: 5px;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+    }
+}

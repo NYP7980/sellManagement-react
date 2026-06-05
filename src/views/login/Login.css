@@ -1,0 +1,27 @@
+.loginMain{
+    height: 100%;
+    min-height: 940px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #2d3a4b;
+   .loginForm{
+        color:white;
+        width: 300px;
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        h1{
+            margin: 20px 0;
+        }
+        .loginInput{
+            width: 300px;
+        }
+        .loginBtn{
+            width: 300px;
+        }
+    }
+}

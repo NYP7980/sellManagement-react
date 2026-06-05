@@ -1,0 +1,7 @@
+.main{
+    .echarstscontainer {
+        width: 100%;
+        min-height: 800px; /* 或使用 min-height 保证可见性 */
+        height: 100%;
+    }
+}

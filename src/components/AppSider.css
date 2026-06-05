@@ -1,0 +1,27 @@
+/* 子菜单项选中样式 */
+.ant-menu-item-selected {
+    background-color: #e6f7ff !important;
+    border-right: 3px solid #1890ff;
+  }
+  
+  /* 父级菜单选中状态 */
+  .ant-menu-submenu-selected > .ant-menu-submenu-title {
+    position: relative;
+    background-color: #f0f5ff !important;
+  }
+  
+  /* 父级菜单左侧指示条 */
+  .ant-menu-submenu-selected > .ant-menu-submenu-title::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background-color: #1890ff;
+  }
+  
+  /* 消除父级菜单展开箭头干扰 */
+  .ant-menu-submenu-selected .ant-menu-submenu-arrow {
+    color: #1890ff !important;
+  }

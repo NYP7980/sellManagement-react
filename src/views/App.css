@@ -1,0 +1,13 @@
+.main{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: auto;
+  min-height: 940px;
+  background-color: #f5f5f5;
+  .loginBtn{
+    width: 100%;
+  }
+}

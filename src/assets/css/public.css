@@ -1,0 +1,16 @@
+.main{
+    margin: 0 auto;
+    width: 100%;
+    max-width: 1200px;
+    min-width: 100%;
+    background-color: #fff;
+}
+.title{
+    line-height: 30px;
+    border-bottom: 1px solid #e6e6e6;
+    text-align: start;
+    padding: 10px;
+    margin-bottom: 10px;
+    font-size: 20px;
+    font-weight: 800;
+}
